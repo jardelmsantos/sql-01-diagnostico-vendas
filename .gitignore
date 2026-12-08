@@ -1,1 +1,9 @@
-/data
+# Dados brutos (grandes demais para o GitHub; baixar no Kaggle)
+data/
+*.csv
+*.zip
+
+# Arquivos de sistema e do editor
+.vscode/
+Thumbs.db
+desktop.ini
