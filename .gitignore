@@ -6,4 +6,8 @@ data/
 # Arquivos de sistema e do editor
 .vscode/
 Thumbs.db
+<<<<<<< HEAD
 desktop.ini
+=======
+desktop.ini
+>>>>>>> f3b19effffc736a0e18f259dc41c7f772650ff78
